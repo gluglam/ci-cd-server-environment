@@ -7,12 +7,10 @@ Documentation of a university project focused on preparing a containerized serve
 This project presents the configuration of a development and deployment environment based on **Ubuntu 24.04.02 LTS**, **Docker**, **GitLab**, **Jenkins**, and **Nginx**.  
 The goal was to create a working CI/CD flow in which code stored in GitLab could trigger a Jenkins pipeline, be built and tested automatically, and then be deployed to a simple website.
 
-The original document contained screenshots from the implementation process. They have been preserved here to document the completed steps. Sensitive data such as passwords and access credentials were intentionally omitted from this Markdown version.
-
->[!NOTE]
-> To test the server picture yourself you need to have [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download [ubuntu_server_antmac.ova](/ci-cd-server-environment/ubuntu_server_antmac.ova) from this repository.
-
-
+> [!IMPORTANT]
+> To test the server locally, install [VirtualBox](https://www.virtualbox.org/wiki/Downloads) and download [ubuntu_server_antmac.ova](/ci-cd-server-environment/ubuntu_server_antmac.ova) from this repository.
+>
+> For testing purposes, the password is available [here](#password-zaq1wsx).
 
 ## Features
 
@@ -33,6 +31,7 @@ The original document contained screenshots from the implementation process. The
   - [Environment](#environment)
   - [Technologies](#technologies)
   - [Initial virtual machine setup](#initial-virtual-machine-setup)
+    - [Password: ```zaq1@WSX```](#password-zaq1wsx)
   - [Installation of Docker and Docker Compose](#installation-of-docker-and-docker-compose)
   - [Configuration of Docker and Nginx](#configuration-of-docker-and-nginx)
     - [Jenkins and GitLab initialization](#jenkins-and-gitlab-initialization)
@@ -76,7 +75,7 @@ sudo apt-get install ubuntu-desktop
 
 After installing the graphical interface, the machine was restarted and the work continued in graphical mode.
 
-Password: ``` zaq1@WSX ```
+### Password: ``` zaq1@WSX ```
 
 ![System environment view](images/image2.png)
 ![Virtual machine confirmation screen](images/image3.png)
